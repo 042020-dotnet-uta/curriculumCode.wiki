@@ -17,58 +17,31 @@
 * * Ask for questions from the audience. 
 * * Batchmates are encouraged to ask questions. 
 
- 
+## Presentation 
+* Begin with an introduction. 
+* Speak with volume, energy, and confidence. 
+* Give your name.   
+* Use your webcam to start out. 
+* Then move to screen-sharing for the demo. 
+* Cover the business purpose of the app. 
+* Cover the technologies used. 
+* Demo the application. 
+* * Walk through its features. 
+* * Explaining features as you go.  
+* * There may not be time to show everything. 
+* * * Show us most features. 
+* * * Tell us about the rest. 
 
-Presentation 
+## Questions 
+* Expect questions from QC and from the instructor(s). 
+* Questions could be about the project's overall design. 
+* How you used or didn’t use features of C# or SQL in p0. 
+* Questions might also just be on week 2 content in general. 
 
-Begin with an introduction. 
-
-Speak with volume, energy, and confidence. 
-
-Give your name.   
-
-Use your webcam to start out. 
-
-Then move to screen-sharing for the demo. 
-
-Cover the business purpose of the app. 
-
-Cover the technologies used. 
-
-Demo the application. 
-
-Walk through its features. 
-
-Explaining features as you go.  
-
-There may not be time to show everything. 
-
-Show us most features. 
-
-Tell us about the rest. 
-
- 
-
-Questions 
-
-Expect questions from QC and from the instructor(s). 
-
-Questions could be about the project's overall design. 
-
-How you used or didn’t use features of C# or SQL in p0. 
-
-Questions might also just be on week 2 content in general. 
-
-If you have not finished a majority of the requirements or are far from a working console application 
-
-The requirement is that you present what you have. 
-
-Talk about what you did accomplish. 
-
-Show what you did implement. 
-
-Talk about what your application plan was and what obstacles you ran into. 
-
-Talk specifically about what technologies you don’t fully understand and how you plan on resolving that difficulty. 
-
-You may be required to continue working and represent a more completed application at a later date. 
+## If you have not finished a majority of the requirements or are far from a working console application 
+* The requirement is that you present what you have. 
+* Talk about what you did accomplish. 
+* Show what you did implement. 
+* Talk about what your application plan was and what obstacles you ran into. 
+* Talk specifically about what technologies you don’t fully understand and how you plan on resolving that difficulty. 
+* You may be required to continue working and represent a more completed application at a later date. 
