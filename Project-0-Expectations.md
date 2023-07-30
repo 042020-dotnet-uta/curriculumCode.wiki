@@ -12,10 +12,10 @@
 * Anything you do not show or mention verbally will be assumed to be incomplete.  
 * We don't have time to ask about every feature you forgot to mention.  
 * You should prepare a demo workflow which:  
-* * Effectively and rapidly shows as much functionality as you can. 
-* * A good concluding sentence or two, so the presentation doesn't just trail off. 
-* * Ask for questions from the audience. 
-* * Batchmates are encouraged to ask questions. 
+  * Effectively and rapidly shows as much functionality as you can. 
+  * A good concluding sentence or two, so the presentation doesn't just trail off. 
+  * Ask for questions from the audience. 
+  * Batchmates are encouraged to ask questions. 
 
 ## Presentation 
 * Begin with an introduction. 
