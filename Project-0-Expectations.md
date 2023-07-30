@@ -26,11 +26,11 @@
 * Cover the business purpose of the app. 
 * Cover the technologies used. 
 * Demo the application. 
-* * Walk through its features. 
-* * Explaining features as you go.  
-* * There may not be time to show everything. 
-* * * Show us most features. 
-* * * Tell us about the rest. 
+  * Walk through its features. 
+  * Explaining features as you go.  
+  * There may not be time to show everything. 
+    * Show us most features. 
+    * Tell us about the rest. 
 
 ## Questions 
 * Expect questions from QC and from the instructor(s). 
